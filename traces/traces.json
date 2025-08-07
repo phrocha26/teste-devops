@@ -1,0 +1,99 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "crud-service"
+            }
+          }
+        ]
+      },
+      "schemaUrl": "https://opentelemetry.io/schemas/1.12.0",
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "go.opentelemetry.io/contrib/instrumentation/go.mongodb.org/mongo-driver/mongo/otelmongo",
+            "version": "0.62.0"
+          },
+          "spans": [
+            {
+              "traceId": "4a55a97ff6dc4dd88dc840507acf2d3b",
+              "spanId": "1b6c4ba872acbca1",
+              "parentSpanId": "019988317d698b12",
+              "name": "users.insert",
+              "flags": 256,
+              "kind": 3,
+              "startTimeUnixNano": "1754535518184768608",
+              "endTimeUnixNano": "1754535518193334088",
+              "attributes": [
+                {
+                  "key": "db.system",
+                  "value": {
+                    "stringValue": "mongodb"
+                  }
+                },
+                {
+                  "key": "db.operation",
+                  "value": {
+                    "stringValue": "insert"
+                  }
+                },
+                {
+                  "key": "db.name",
+                  "value": {
+                    "stringValue": "tracingdb"
+                  }
+                },
+                {
+                  "key": "net.transport",
+                  "value": {
+                    "stringValue": "ip_tcp"
+                  }
+                },
+                {
+                  "key": "net.peer.port",
+                  "value": {
+                    "intValue": "27017"
+                  }
+                },
+                {
+                  "key": "net.peer.name",
+                  "value": {
+                    "stringValue": "mongo:27017[-5]"
+                  }
+                },
+                {
+                  "key": "db.mongodb.collection",
+                  "value": {
+                    "stringValue": "users"
+                  }
+                }
+              ],
+              "status": {}
+            }
+          ]
+        },
+        {
+          "scope": {
+            "name": "crud-service"
+          },
+          "spans": [
+            {
+              "traceId": "4a55a97ff6dc4dd88dc840507acf2d3b",
+              "spanId": "019988317d698b12",
+              "name": "POST /users",
+              "flags": 256,
+              "kind": 1,
+              "startTimeUnixNano": "1754535518176359328",
+              "endTimeUnixNano": "1754535518193743618",
+              "status": {}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
